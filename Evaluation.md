@@ -386,28 +386,31 @@ Performance tests were conducted with **1000 requests** and varying concurrency 
 
 #### Throughput (requests per second)
 
-Concurrency | Throughput
-10 | 2119.68
-100 | 1681.80
-1000 | 1845.65
+| Concurrency | Throughput |
+| --- | --- |
+| 10 | 2119.68 |
+| 100 | 1681.80 |
+| 1000 | 1845.65 |
 
 The throughput initially decreases and then increases slightly as concurrency grows.
 
 #### Average Time per Request
 
-Concurrency | Time per request
-10 | 0.472
-100 | 0.595
-1000 | 0.542
+|Concurrency | Time per request |
+|---|---|
+|10 | 0.472|
+|100 | 0.595|
+|1000 | 0.542|
 
 Average processing time generally increases with higher concurrency.
 
 #### Transfer Rate
 
-Concurrency | Transfer Rate
-10 | 2043.09
-100 | 1621.03
-1000 | 1778.96
+|Concurrency | Transfer Rate|
+|---|---|
+|10 | 2043.09|
+|100 | 1621.03|
+|1000 | 1778.96|
 
 The transfer rate first decreases and then slightly increases.
 
