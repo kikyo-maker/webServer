@@ -288,10 +288,10 @@ The server re-encapsulates the message and sends it back to the client using **s
 
 #### 4.2.2 Handling of Four Error Types
 
-400 — request syntax error
-404 — requested file not found
-501 — unsupported method
-505 — unsupported HTTP version
+- 400 — request syntax error
+- 404 — requested file not found
+- 501 — unsupported method
+- 505 — unsupported HTTP version
 
 
 #### 4.2.3 Buffer Management and Disk Error Handling
