@@ -1,8 +1,8 @@
 # Design and Implementation of a Web Server
 
-> Course: Computer Networking
-> April, 2022
-> CoIC, TJU
+> - Course: Computer Networking
+> - April, 2022
+> - CoIC, TJU
 
 ## 1. Abstract
 
