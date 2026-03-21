@@ -228,9 +228,7 @@ Time + Error Type + PID + Error Message
 
 **Pipeline Concurrency**
 
-The server processes multiple requests sent via the same TCP connection sequentially according to **RFC2616 pipelining rules**.
-
-If one request fails, the server must still correctly parse subsequent requests.
+The server processes multiple requests sent via the same TCP connection sequentially according to **RFC2616 pipelining rules**. If one request fails, the server must still correctly parse subsequent requests.
 
 **Select-based Concurrency**
 
@@ -260,9 +258,7 @@ The client opens a test command file using **fopen()**, reads its contents with 
 
 #### 4.1.3 Lexical Parsing
 
-To support multi-line text parsing, the **request_header module** in parser.y is extended to recursively parse HTTP headers.
-
-The new rule added is:
+To support multi-line text parsing, the **request_header module** in parser.y is extended to recursively parse HTTP headers. The new rule added is:
 
 ```
 token ows t_colon ows text ows t_crlf request_header
@@ -318,9 +314,7 @@ Logs are appended to a file using **fopen() with "a+" mode**.
 
 ### 4.3 Implementation of HTTP Concurrent Requests
 
-Pipeline processing is implemented using a **while loop** that processes multiple requests sequentially from the same TCP connection.
-
-Each request is parsed, processed, and cleared from the buffer before the next request is handled.
+Pipeline processing is implemented using a **while loop** that processes multiple requests sequentially from the same TCP connection. Each request is parsed, processed, and cleared from the buffer before the next request is handled.
 
 <img width="616" height="828" alt="image" src="https://github.com/user-attachments/assets/ecd0d7f4-b748-48d7-af57-f4778d87bfd7" />
 
@@ -338,11 +332,9 @@ The server socket descriptor is added to **preSock**, and the maximum descriptor
 
 #### 4.4.2 Loop Monitoring
 
-The server continuously calls **select()** to detect readable sockets.
+The server continuously calls **select()** to detect readable sockets. 
 
-If the readable descriptor is the server socket, a new client connection is accepted.
-
-Otherwise, the server reads data from the client socket and processes the request.
+If the readable descriptor is the server socket, a new client connection is accepted. Otherwise, the server reads data from the client socket and processes the request.
 
 <img width="571" height="968" alt="image" src="https://github.com/user-attachments/assets/35bf3d8e-b58f-4bcb-9194-653fb4a13850" />
 
